@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f9f9f9;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  background: #fff;
+  width: 100%;
+  max-width: 540px;
+  border-radius: 10px;
+  padding: 30px 40px 50px;
+  box-shadow: 0 4px 15px rgb(0 0 0 / 0.1);
+}
+
+h2 {
+  color: #002765;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.input-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.input-row input {
+  flex: 1;
+  padding: 10px 15px;
+  border-radius: 6px;
+  border: 1.5px solid #ccc;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.input-row input:focus {
+  border-color: #0057b7;
+}
+
+.input-row button {
+  padding: 11px 25px;
+  background-color: #007bff;
+  border: none;
+  color: white;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  font-size: 16px;
+}
+
+.input-row button:hover {
+  background-color: #0056b3;
+}
+
+h3 {
+  margin-bottom: 15px;
+  color: #333;
+  font-weight: 600;
+}
+
+ul.product-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+ul.product-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 15px;
+  border-bottom: 1px solid #ddd;
+  font-size: 16px;
+  color: #222;
+}
+
+ul.product-list li:last-child {
+  border-bottom: none;
+}
+
+.product-name {
+  flex: 1;
+  padding-right: 10px;
+  word-break: break-word;
+}
+
+.icon-btn {
+  cursor: pointer;
+  color: #555;
+  margin-left: 10px;
+  font-size: 18px;
+  user-select: none;
+  transition: color 0.2s;
+}
+
+.icon-btn:hover {
+  color: #007bff;
+}
+
+/* Editable input style */
+.edit-input {
+  width: 100%;
+  padding: 6px 8px;
+  font-size: 16px;
+  border: 1.5px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+}
